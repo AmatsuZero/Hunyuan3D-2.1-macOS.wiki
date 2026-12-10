@@ -4,9 +4,9 @@
 
 ## 从原图看成品
 
-![咖啡原图与两组最终材质模型：左为原图，中为 rembg，右为 Vision](https://raw.githubusercontent.com/wiki/AmatsuZero/Hunyuan3D-2.1-macOS/assets/vision-rembg-2026-12-10/coffee-review.jpg)
+![左为咖啡原图，中为 rembg，右为 Apple Vision；红框标出右侧下排两个视角中的杯壁浅色斑](https://raw.githubusercontent.com/wiki/AmatsuZero/Hunyuan3D-2.1-macOS/assets/vision-rembg-2026-12-10/coffee-review-annotated.png)
 
-**咖啡：** 看下排的两个角度。Vision 一侧杯壁出现浅色斑，rembg 没有同样的斑块。Vision 的新模型与历史 Vision 成品的网格、UV、两张内嵌纹理像素完全相同。rembg 相对其历史结果的网格和 UV 也相同，四视图共同区域基础色平均绝对差为 0.54/255。输入是单张照片，背面没有实拍真值；这里记录的是可重复的外观风险。
+**咖啡：** 右侧下排的两个红框标出同一处杯壁浅色斑：左图在杯壁右缘，右图在杯壁左缘。与中栏 rembg 的相同角度对照，没有看到同样的斑块。Vision 的新模型与历史 Vision 成品的网格、UV、两张内嵌纹理像素完全相同。rembg 相对其历史结果的网格和 UV 也相同，四视图共同区域基础色平均绝对差为 0.54/255。输入是单张照片，背面没有实拍真值；这里记录的是可重复的外观风险。
 
 ![芦荟两种引擎生成的最终模型四视图，左为 rembg，右为 Vision](https://raw.githubusercontent.com/wiki/AmatsuZero/Hunyuan3D-2.1-macOS/assets/vision-rembg-2026-12-10/aloe-four-views.jpg)
 
@@ -56,6 +56,6 @@ IoU 是交集面积除以并集面积；输入 alpha 按 ≥128 二值化。成�
 | 咖啡本轮成品 | [rembg GLB](https://raw.githubusercontent.com/wiki/AmatsuZero/Hunyuan3D-2.1-macOS/assets/vision-rembg-2026-12-10/coffee-rembg.glb) · [Vision GLB](https://raw.githubusercontent.com/wiki/AmatsuZero/Hunyuan3D-2.1-macOS/assets/vision-rembg-2026-12-10/coffee-vision.glb) |
 | 芦荟归档成品 | [rembg GLB](https://raw.githubusercontent.com/wiki/AmatsuZero/Hunyuan3D-2.1-macOS/assets/vision-rembg-2026-12-10/aloe-rembg.glb) · [Vision GLB](https://raw.githubusercontent.com/wiki/AmatsuZero/Hunyuan3D-2.1-macOS/assets/vision-rembg-2026-12-10/aloe-vision.glb) |
 | 透明机器人归档成品 | [保留原始 alpha 的 GLB](https://raw.githubusercontent.com/wiki/AmatsuZero/Hunyuan3D-2.1-macOS/assets/vision-rembg-2026-12-10/robot-preserved-alpha.glb) |
-| 原尺寸对照图 | [咖啡](https://raw.githubusercontent.com/wiki/AmatsuZero/Hunyuan3D-2.1-macOS/assets/vision-rembg-2026-12-10/coffee-review.jpg) · [芦荟](https://raw.githubusercontent.com/wiki/AmatsuZero/Hunyuan3D-2.1-macOS/assets/vision-rembg-2026-12-10/aloe-four-views.jpg) · [输入前景](https://raw.githubusercontent.com/wiki/AmatsuZero/Hunyuan3D-2.1-macOS/assets/vision-rembg-2026-12-10/foreground-review.png) |
+| 原尺寸对照图 | [咖啡（无标注原图）](https://raw.githubusercontent.com/wiki/AmatsuZero/Hunyuan3D-2.1-macOS/assets/vision-rembg-2026-12-10/coffee-review.jpg) · [芦荟](https://raw.githubusercontent.com/wiki/AmatsuZero/Hunyuan3D-2.1-macOS/assets/vision-rembg-2026-12-10/aloe-four-views.jpg) · [输入前景](https://raw.githubusercontent.com/wiki/AmatsuZero/Hunyuan3D-2.1-macOS/assets/vision-rembg-2026-12-10/foreground-review.png) |
 
 咖啡原图来自 [scikit-image 的 data.coffee](https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.coffee)；芦荟和机器人为 Hunyuan3D 项目示例。证据包内记录源文件名、像素尺寸及哈希。五份公开 GLB 均已删除导出器写入的本机源路径；模型和纹理所在的二进制块逐字节未变。原始与公开文件的 SHA-256 映射见包内 `published-glbs.json`，下载请使用公开附件校验清单。
