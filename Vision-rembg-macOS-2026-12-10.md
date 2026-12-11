@@ -59,3 +59,7 @@ IoU 是交集面积除以并集面积；输入 alpha 按 ≥128 二值化。成�
 | 原尺寸对照图 | [咖啡（无标注原图）](https://raw.githubusercontent.com/wiki/AmatsuZero/Hunyuan3D-2.1-macOS/assets/vision-rembg-2026-12-10/coffee-review.jpg) · [芦荟](https://raw.githubusercontent.com/wiki/AmatsuZero/Hunyuan3D-2.1-macOS/assets/vision-rembg-2026-12-10/aloe-four-views.jpg) · [输入前景](https://raw.githubusercontent.com/wiki/AmatsuZero/Hunyuan3D-2.1-macOS/assets/vision-rembg-2026-12-10/foreground-review.png) |
 
 咖啡原图来自 [scikit-image 的 data.coffee](https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.coffee)；芦荟和机器人为 Hunyuan3D 项目示例。证据包内记录源文件名、像素尺寸及哈希。五份公开 GLB 均已删除导出器写入的本机源路径；模型和纹理所在的二进制块逐字节未变。原始与公开文件的 SHA-256 映射见包内 `published-glbs.json`，下载请使用公开附件校验清单。
+
+## 后续实验（2026-12-11）
+
+2×2 白模与 Paint 参考图对照、杯壁位置索引干预、三后端性能基准及系统图像 API 的依赖和内存结论，见[后续实验报告](macOS-MLX-performance-and-Vision-attribution-2026-12-11)。
