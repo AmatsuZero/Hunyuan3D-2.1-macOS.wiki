@@ -867,14 +867,14 @@ MLX 是更高层次的机器学习计算框架，在 Apple GPU 上仍然利用 M
 
 ## 12. 参考资料
 
-- [[Hunyuan3D-2.1-macOS](https://github.com/AmatsuZero/Hunyuan3D-2.1-macOS)](https://github.com/AmatsuZero/Hunyuan3D-2.1-macOS)
-- [[Tencent Hunyuan3D-2.1](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1)](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1)
-- [[Hunyuan3D 2.1: From Images to High-Fidelity 3D Assets with Production-Ready PBR Material](https://arxiv.org/abs/2506.15442)](https://arxiv.org/abs/2506.15442)
-- [[Hunyuan3D 2.0: Scaling Diffusion Models for High Resolution Textured 3D Assets Generation](https://arxiv.org/abs/2501.12202)](https://arxiv.org/abs/2501.12202)
-- [[Apple MLX](https://github.com/ml-explore/mlx)](https://github.com/ml-explore/mlx)
-- [[Apple Metal](https://developer.apple.com/metal/)](https://developer.apple.com/metal/)
-- [[Apple Vision](https://developer.apple.com/documentation/vision)](https://developer.apple.com/documentation/vision)
-- [[Khronos glTF](https://www.khronos.org/gltf/)](https://www.khronos.org/gltf/)
+- [Hunyuan3D-2.1-macOS](https://github.com/AmatsuZero/Hunyuan3D-2.1-macOS)
+- [Tencent Hunyuan3D-2.1](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1)
+- [Hunyuan3D 2.1: From Images to High-Fidelity 3D Assets with Production-Ready PBR Material](https://arxiv.org/abs/2506.15442)
+- [Hunyuan3D 2.0: Scaling Diffusion Models for High Resolution Textured 3D Assets Generation](https://arxiv.org/abs/2501.12202)
+- [Apple MLX](https://github.com/ml-explore/mlx)](https://github.com/ml-explore/mlx)
+- [Apple Metal](https://developer.apple.com/metal/)](https://developer.apple.com/metal/)
+- [Apple Vision](https://developer.apple.com/documentation/vision)](https://developer.apple.com/documentation/vision)
+- [Khronos glTF](https://www.khronos.org/gltf/)](https://www.khronos.org/gltf/)
 
 ---
 
