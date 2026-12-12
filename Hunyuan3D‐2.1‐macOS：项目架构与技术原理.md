@@ -10,22 +10,22 @@ Hunyuan3D-Paint | 纹理与材质生成 | 美术师 | 2B
 
 ## 目录
 
-- [[1. 项目简介](https://github.com/AmatsuZero/Hunyuan3D-2.1-macOS/wiki/_new#1-%E9%A1%B9%E7%9B%AE%E7%AE%80%E4%BB%8B)](#1-项目简介)
-- [[2. 整体生成流程](https://github.com/AmatsuZero/Hunyuan3D-2.1-macOS/wiki/_new#2-%E6%95%B4%E4%BD%93%E7%94%9F%E6%88%90%E6%B5%81%E7%A8%8B)](#2-整体生成流程)
-- [[3. Shape：三维几何生成](https://github.com/AmatsuZero/Hunyuan3D-2.1-macOS/wiki/_new#3-shape%E4%B8%89%E7%BB%B4%E5%87%A0%E4%BD%95%E7%94%9F%E6%88%90)](#3-shape三维几何生成)
-- [[4. Paint：纹理与材质生成](https://github.com/AmatsuZero/Hunyuan3D-2.1-macOS/wiki/_new#4-paint%E7%BA%B9%E7%90%86%E4%B8%8E%E6%9D%90%E8%B4%A8%E7%94%9F%E6%88%90)](#4-paint纹理与材质生成)
-- [[5. Shape 与 Paint 的关系](https://github.com/AmatsuZero/Hunyuan3D-2.1-macOS/wiki/_new#5-shape-%E4%B8%8E-paint-%E7%9A%84%E5%85%B3%E7%B3%BB)](#5-shape-与-paint-的关系)
-- [[6. macOS 平台适配与优化](https://github.com/AmatsuZero/Hunyuan3D-2.1-macOS/wiki/_new#6-macos-%E5%B9%B3%E5%8F%B0%E9%80%82%E9%85%8D%E4%B8%8E%E4%BC%98%E5%8C%96)](#6-macos-平台适配与优化)
-- [[7. 模型生成的能力边界](https://github.com/AmatsuZero/Hunyuan3D-2.1-macOS/wiki/_new#7-%E6%A8%A1%E5%9E%8B%E7%94%9F%E6%88%90%E7%9A%84%E8%83%BD%E5%8A%9B%E8%BE%B9%E7%95%8C)](#7-模型生成的能力边界)
-- [[8. 项目技术组成](https://github.com/AmatsuZero/Hunyuan3D-2.1-macOS/wiki/_new#8-%E9%A1%B9%E7%9B%AE%E6%8A%80%E6%9C%AF%E7%BB%84%E6%88%90)](#8-项目技术组成)
-- [[9. 源码阅读指南](https://github.com/AmatsuZero/Hunyuan3D-2.1-macOS/wiki/_new#9-%E6%BA%90%E7%A0%81%E9%98%85%E8%AF%BB%E6%8C%87%E5%8D%97)](#9-源码阅读指南)
-- [[10. 常见问题](https://github.com/AmatsuZero/Hunyuan3D-2.1-macOS/wiki/_new#10-%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)](#10-常见问题)
-- [[11. 术语表](https://github.com/AmatsuZero/Hunyuan3D-2.1-macOS/wiki/_new#11-%E6%9C%AF%E8%AF%AD%E8%A1%A8)](#11-术语表)
-- [[12. 参考资料](https://github.com/AmatsuZero/Hunyuan3D-2.1-macOS/wiki/_new#12-%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99)](#12-参考资料)
+- [1. 项目简介](https://github.com/AmatsuZero/Hunyuan3D-2.1-macOS/wiki/Hunyuan3D%E2%80%902.1%E2%80%90macOS%EF%BC%9A%E9%A1%B9%E7%9B%AE%E6%9E%B6%E6%9E%84%E4%B8%8E%E6%8A%80%E6%9C%AF%E5%8E%9F%E7%90%86/_edit#1-%E9%A1%B9%E7%9B%AE%E7%AE%80%E4%BB%8B)
+- [2. 整体生成流程](https://github.com/AmatsuZero/Hunyuan3D-2.1-macOS/wiki/Hunyuan3D%E2%80%902.1%E2%80%90macOS%EF%BC%9A%E9%A1%B9%E7%9B%AE%E6%9E%B6%E6%9E%84%E4%B8%8E%E6%8A%80%E6%9C%AF%E5%8E%9F%E7%90%86/_edit#2-%E6%95%B4%E4%BD%93%E7%94%9F%E6%88%90%E6%B5%81%E7%A8%8B)
+- [3. Shape：三维几何生成](https://github.com/AmatsuZero/Hunyuan3D-2.1-macOS/wiki/Hunyuan3D%E2%80%902.1%E2%80%90macOS%EF%BC%9A%E9%A1%B9%E7%9B%AE%E6%9E%B6%E6%9E%84%E4%B8%8E%E6%8A%80%E6%9C%AF%E5%8E%9F%E7%90%86/_edit#3-shape%E4%B8%89%E7%BB%B4%E5%87%A0%E4%BD%95%E7%94%9F%E6%88%90)
+- [4. Paint：纹理与材质生成](https://github.com/AmatsuZero/Hunyuan3D-2.1-macOS/wiki/Hunyuan3D%E2%80%902.1%E2%80%90macOS%EF%BC%9A%E9%A1%B9%E7%9B%AE%E6%9E%B6%E6%9E%84%E4%B8%8E%E6%8A%80%E6%9C%AF%E5%8E%9F%E7%90%86/_edit#4-paint%E7%BA%B9%E7%90%86%E4%B8%8E%E6%9D%90%E8%B4%A8%E7%94%9F%E6%88%90)
+- [5. Shape 与 Paint 的关系](https://github.com/AmatsuZero/Hunyuan3D-2.1-macOS/wiki/Hunyuan3D%E2%80%902.1%E2%80%90macOS%EF%BC%9A%E9%A1%B9%E7%9B%AE%E6%9E%B6%E6%9E%84%E4%B8%8E%E6%8A%80%E6%9C%AF%E5%8E%9F%E7%90%86/_edit#5-shape-%E4%B8%8E-paint-%E7%9A%84%E5%85%B3%E7%B3%BB)
+- [6. macOS 平台适配与优化](https://github.com/AmatsuZero/Hunyuan3D-2.1-macOS/wiki/Hunyuan3D%E2%80%902.1%E2%80%90macOS%EF%BC%9A%E9%A1%B9%E7%9B%AE%E6%9E%B6%E6%9E%84%E4%B8%8E%E6%8A%80%E6%9C%AF%E5%8E%9F%E7%90%86/_edit#6-macos-%E5%B9%B3%E5%8F%B0%E9%80%82%E9%85%8D%E4%B8%8E%E4%BC%98%E5%8C%96)
+- [7. 模型生成的能力边界](https://github.com/AmatsuZero/Hunyuan3D-2.1-macOS/wiki/Hunyuan3D%E2%80%902.1%E2%80%90macOS%EF%BC%9A%E9%A1%B9%E7%9B%AE%E6%9E%B6%E6%9E%84%E4%B8%8E%E6%8A%80%E6%9C%AF%E5%8E%9F%E7%90%86/_edit#7-%E6%A8%A1%E5%9E%8B%E7%94%9F%E6%88%90%E7%9A%84%E8%83%BD%E5%8A%9B%E8%BE%B9%E7%95%8C)]
+- [8. 项目技术组成](https://github.com/AmatsuZero/Hunyuan3D-2.1-macOS/wiki/Hunyuan3D%E2%80%902.1%E2%80%90macOS%EF%BC%9A%E9%A1%B9%E7%9B%AE%E6%9E%B6%E6%9E%84%E4%B8%8E%E6%8A%80%E6%9C%AF%E5%8E%9F%E7%90%86/_edit#8-%E9%A1%B9%E7%9B%AE%E6%8A%80%E6%9C%AF%E7%BB%84%E6%88%90)
+- [9. 源码阅读指南](https://github.com/AmatsuZero/Hunyuan3D-2.1-macOS/wiki/Hunyuan3D%E2%80%902.1%E2%80%90macOS%EF%BC%9A%E9%A1%B9%E7%9B%AE%E6%9E%B6%E6%9E%84%E4%B8%8E%E6%8A%80%E6%9C%AF%E5%8E%9F%E7%90%86/_edit#9-%E6%BA%90%E7%A0%81%E9%98%85%E8%AF%BB%E6%8C%87%E5%8D%97)
+- [10. 常见问题](https://github.com/AmatsuZero/Hunyuan3D-2.1-macOS/wiki/Hunyuan3D%E2%80%902.1%E2%80%90macOS%EF%BC%9A%E9%A1%B9%E7%9B%AE%E6%9E%B6%E6%9E%84%E4%B8%8E%E6%8A%80%E6%9C%AF%E5%8E%9F%E7%90%86/_edit#10-%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
+- [11. 术语表](https://github.com/AmatsuZero/Hunyuan3D-2.1-macOS/wiki/Hunyuan3D%E2%80%902.1%E2%80%90macOS%EF%BC%9A%E9%A1%B9%E7%9B%AE%E6%9E%B6%E6%9E%84%E4%B8%8E%E6%8A%80%E6%9C%AF%E5%8E%9F%E7%90%86/_edit#11-%E6%9C%AF%E8%AF%AD%E8%A1%A8)
+- [12. 参考资料](https://github.com/AmatsuZero/Hunyuan3D-2.1-macOS/wiki/Hunyuan3D%E2%80%902.1%E2%80%90macOS%EF%BC%9A%E9%A1%B9%E7%9B%AE%E6%9E%B6%E6%9E%84%E4%B8%8E%E6%8A%80%E6%9C%AF%E5%8E%9F%E7%90%86/_edit#12-%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99)
 
 ## 1. 项目简介
 
-[[Hunyuan3D-2.1-macOS](https://github.com/AmatsuZero/Hunyuan3D-2.1-macOS)](https://github.com/AmatsuZero/[Hunyuan3D-2.1](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1)-macOS) 是基于腾讯 [Hunyuan3D-2.1](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1) 的 Apple Silicon 优化项目。
+[Hunyuan3D-2.1-macOS](https://github.com/AmatsuZero/Hunyuan3D-2.1-macOS)是基于腾讯 [Hunyuan3D-2.1](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1) 的 Apple Silicon 优化项目。
 
 项目的核心能力是：
 
