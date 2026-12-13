@@ -13,11 +13,13 @@
 
 | 日期 | 实验 | 回答的问题 |
 | --- | --- | --- |
+| 2026-12-13 | [U2NET 懒加载与 MLX 成品对照](https://github.com/AmatsuZero/Hunyuan3D-2.1-macOS/wiki/U2NET-lazy-loading-and-MLX-2026-12-13) | 透明图能省多少内存？为什么换成同权重 MLX 后，红杯仍有变化？ |
 | 2026-12-12 | [前景推理的内存与依赖](https://github.com/AmatsuZero/Hunyuan3D-2.1-macOS/wiki/%E5%89%8D%E6%99%AF%E6%8E%A8%E7%90%86%E7%9A%84%E5%86%85%E5%AD%98%E4%B8%8E%E4%BE%9D%E8%B5%96) | 去掉 ONNX 能省多少？八次完整生成能否复现之前的峰值差距？ |
 | 2026-12-11 | [推理性能与杯壁浅斑归因](https://github.com/AmatsuZero/Hunyuan3D-2.1-macOS/wiki/macOS-MLX-performance-and-Vision-attribution-2026-12-11) | 三种后端各慢在哪里？为什么浅斑跟着白模变化？ |
 | 2026-12-10 | [Vision 与 rembg 实机对照](https://github.com/AmatsuZero/Hunyuan3D-2.1-macOS/wiki/Vision-rembg-macOS-2026-12-10) | 同一张原图换抠图引擎，最终模型看起来有什么不同？ |
 
 ## 数据与成品
 
+- [12 月 13 日的入口记录、内存曲线与红杯四视图](https://github.com/AmatsuZero/Hunyuan3D-2.1-macOS/wiki/U2NET-lazy-loading-and-MLX-2026-12-13#%E5%A4%8D%E6%A0%B8%E6%95%B0%E6%8D%AE)
 - [12 月 12 日：测量表、杯壁裁片与成品四视图](https://github.com/AmatsuZero/Hunyuan3D-2.1-macOS/wiki/%E5%89%8D%E6%99%AF%E6%8E%A8%E7%90%86%E7%9A%84%E5%86%85%E5%AD%98%E4%B8%8E%E4%BE%9D%E8%B5%96#%E5%A4%8D%E6%A0%B8%E6%95%B0%E6%8D%AE)
 - [12 月 10 日：三张原图、证据包与五份 PBR 模型](https://github.com/AmatsuZero/Hunyuan3D-2.1-macOS/wiki/Vision-rembg-macOS-2026-12-10#%E6%95%B0%E6%8D%AE%E5%9B%BE%E7%89%87%E5%92%8C%E6%A8%A1%E5%9E%8B%E4%B8%8B%E8%BD%BD)
